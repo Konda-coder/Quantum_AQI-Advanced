@@ -1,0 +1,455 @@
+/* assets/style.css */
+
+/* Main Background */
+.stApp {
+    background-color: #020d1f;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hiding Streamlit Components */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+[data-testid="stSidebar"] {display: none;}
+[data-testid="stHeader"] {display: none;}
+[data-testid="stDecoration"] {display: none;}
+header {visibility: hidden;}
+
+/* Headings */
+h1, h2, h3 {
+    color: #00f3ff;
+    text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+}
+
+/* Custom Card Style */
+div.css-1r6slb0.e1tzin5v2 {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid #00f3ff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(14, 122, 128, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+div.css-1r6slb0.e1tzin5v2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.5);
+}
+
+/* Gradient Buttons */
+.stButton > button {
+    background: linear-gradient(45deg, #00f3ff, #bd00ff);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(189, 0, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 0 20px rgba(189, 0, 255, 0.8);
+    transform: scale(1.05);
+}
+
+/* Metrics */
+[data-testid="stMetricValue"] {
+    color: #00ff9f;
+    text-shadow: 0 0 10px #00ff9f;
+}
+
+/* Custom Neon Card Class (to be used with st.markdown) */
+.neon-card {
+    background-color: #121826;
+    border: 1px solid #00f3ff;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+    text-align: center;
+    transition: 0.3s;
+    min-height: 150px;
+}
+.neon-card:hover {
+    box-shadow: 0 0 25px rgba(0, 243, 255, 0.6);
+    border-color: #bd00ff;
+    transform: translateY(-5px);
+}
+.neon-card h3, .neon-card h4 {
+    color: #00b7eb;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.neon-card h2 {
+    margin: 10px 0;
+    font-weight: 700;
+}
+.neon-card p {
+    color: #e0e0e0;
+}
+
+/* Glowing Text & Tables */
+.glow-cyan {
+    color: #00f3ff !important;
+    text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+}
+.glow-green {
+    color: #00ff88 !important;
+    text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+}
+.glow-pink {
+    color: #ff007f !important;
+    text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f;
+}
+
+.glowing-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+.glowing-table td {
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.glowing-table tr:hover td {
+    border-color: #00f3ff;
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+}
+/* Tooltip styling */
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 280px;
+    background-color: #121826;
+    color: #fff;
+    text-align: left;
+    border: 1px solid #00f3ff;
+    border-radius: 8px;
+    padding: 15px;
+    position: absolute;
+    z-index: 1000;
+    bottom: 150%;
+    right: 0;
+    opacity: 0;
+    transition: opacity 0.3s, visibility 0.3s;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+.info-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    background-color: rgba(0, 243, 255, 0.1);
+    border: 1px solid #00f3ff;
+    border-radius: 50%;
+    color: #00f3ff;
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'serif';
+}
+
+/* Alert Banner */
+.alert-banner-red {
+    background-color: rgba(255, 0, 79, 0.1);
+    border: 1px solid #ff004f;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 0, 79, 0.3);
+}
+
+.alert-banner-red h3 {
+    color: #ff004f !important;
+    text-shadow: 0 0 10px #ff004f;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Glassmorphism Button for Anomaly Log */
+.glass-button-container .stButton > button {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    text-shadow: none !important;
+    font-size: 0.8rem !important;
+    height: auto !important;
+    padding: 8px 16px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.glass-button-container .stButton > button:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    transform: scale(1.02) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 243, 255, 0.1) !important;
+}
+
+/* ========================================
+   AWARENESS HUB MODULE STYLES
+   ======================================== */
+
+/* Awareness Hub Card Grid (4x2 layout) */
+.awareness-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 35px;
+    margin: 30px 0;
+    padding: 20px;
+}
+
+@media (max-width: 1200px) {
+    .awareness-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .awareness-card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Awareness Neon Cards (Square Cards) */
+.awareness-neon-card {
+    background: linear-gradient(135deg, rgba(18, 24, 38, 0.9), rgba(11, 15, 25, 0.95));
+    border: 2px solid #00f3ff;
+    border-radius: 15px;
+    padding: 20px 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.3), inset 0 0 15px rgba(0, 243, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 120px;
+}
+
+.awareness-neon-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 243, 255, 0.1) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.awareness-neon-card:hover::before {
+    opacity: 1;
+}
+
+.awareness-neon-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #bd00ff;
+    box-shadow: 0 0 35px rgba(0, 243, 255, 0.6), 
+                0 0 50px rgba(189, 0, 255, 0.4),
+                inset 0 0 25px rgba(0, 243, 255, 0.1);
+}
+
+.awareness-neon-card h3 {
+    color: #00f3ff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 0 0 15px rgba(0, 243, 255, 0.8), 0 0 25px rgba(0, 243, 255, 0.5);
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.awareness-neon-card:hover h3 {
+    color: #bd00ff;
+    text-shadow: 0 0 20px rgba(189, 0, 255, 0.9), 0 0 35px rgba(189, 0, 255, 0.6);
+    transform: scale(1.05);
+}
+
+.awareness-neon-card p {
+    color: #a0a0a0;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* Neon Title for Awareness Pages */
+.neon-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #00f3ff;
+    text-align: center;
+    text-shadow: 0 0 15px #00f3ff, 0 0 30px #00f3ff, 0 0 45px rgba(0, 243, 255, 0.5);
+    margin: 30px 0;
+    letter-spacing: 2px;
+    animation: neon-pulse 3s ease-in-out infinite;
+}
+
+@keyframes neon-pulse {
+    0%, 100% {
+        text-shadow: 0 0 15px #00f3ff, 0 0 30px #00f3ff, 0 0 45px rgba(0, 243, 255, 0.5);
+    }
+    50% {
+        text-shadow: 0 0 20px #00f3ff, 0 0 40px #00f3ff, 0 0 60px rgba(0, 243, 255, 0.7);
+    }
+}
+
+/* Section Headers */
+.section-header {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #00ff88;
+    margin: 35px 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(0, 255, 136, 0.3);
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
+    letter-spacing: 1px;
+}
+
+/* Neon Content Boxes */
+.neon-box {
+    background: rgba(18, 24, 38, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(0, 243, 255, 0.4);
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.15), inset 0 0 15px rgba(0, 243, 255, 0.05);
+    transition: all 0.3s ease;
+    line-height: 1.8;
+}
+
+.neon-box:hover {
+    border-color: rgba(0, 243, 255, 0.6);
+    box-shadow: 0 0 30px rgba(0, 243, 255, 0.25), inset 0 0 20px rgba(0, 243, 255, 0.08);
+    transform: translateX(5px);
+}
+
+.neon-box h4 {
+    color: #00b7eb;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgba(0, 183, 235, 0.5);
+}
+
+.neon-box p {
+    color: #e0e0e0;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.neon-box ul, .neon-box ol {
+    color: #d0d0d0;
+    margin-left: 25px;
+    line-height: 2;
+}
+
+.neon-box li {
+    margin-bottom: 10px;
+    color: #d0d0d0;
+}
+
+.neon-box li strong {
+    color: #00f3ff;
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.4);
+}
+
+/* Awareness Hub Main Title Container */
+.awareness-hub-header {
+    text-align: center;
+    margin: 40px 0;
+    padding: 30px;
+    background: linear-gradient(135deg, rgba(0, 243, 255, 0.05), rgba(189, 0, 255, 0.05));
+    border-radius: 20px;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+}
+
+.awareness-hub-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #00f3ff;
+    text-shadow: 0 0 20px #00f3ff, 0 0 40px #00f3ff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.awareness-hub-subtitle {
+    font-size: 1.3rem;
+    color: #00ff88;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* Back Button Styling for Awareness Pages */
+.awareness-back-btn {
+    background: linear-gradient(45deg, #00f3ff, #bd00ff);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 0 15px rgba(189, 0, 255, 0.5);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.awareness-back-btn:hover {
+    box-shadow: 0 0 25px rgba(189, 0, 255, 0.8), 0 0 35px rgba(0, 243, 255, 0.6);
+    transform: scale(1.05);
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+    .neon-title {
+        font-size: 2rem;
+    }
+    
+    .section-header {
+        font-size: 1.4rem;
+    }
+    
+    .awareness-hub-title {
+        font-size: 2rem;
+    }
+    
+    .awareness-hub-subtitle {
+        font-size: 1rem;
+    }
+}
