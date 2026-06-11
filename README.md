@@ -191,12 +191,7 @@ This project is open-source and available for educational and commercial use.
 
 ## 👤 Contact
 
-**Developer**: Shadow  
-**Telegram**: [@Shadow_5611](https://t.me/Shadow_5611)
-
-For questions, suggestions, or collaboration opportunities, feel free to reach out!
-
----
+**Developer**: Revan 
 
 ## 🙏 Acknowledgments
 
